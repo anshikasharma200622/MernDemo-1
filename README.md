@@ -1,1 +1,1 @@
-# Day-1
+# MernDemo-1
